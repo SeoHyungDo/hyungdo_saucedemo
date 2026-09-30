@@ -1,4 +1,7 @@
 pytest
+Appium-Python-Client
 selenium
+allure-pytest
 requests
-webdriver-manager
+slack-bolt
+python-dotenv
