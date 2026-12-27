@@ -9,6 +9,7 @@ import platform
 
 class saucedemo_home:
     def __init__(self, driver): #생성자, 객체를 생성할 때 driver객체를 인자로 넣어 줄 것이라 생각하고 그 driver 객체를 받아 self.driver에 할당
+
         self.driver = driver
         self.input_id = (By.ID, 'user-name')
         self.input_pw = (By.ID, 'password')

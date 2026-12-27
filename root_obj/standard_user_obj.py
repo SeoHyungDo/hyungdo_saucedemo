@@ -134,4 +134,3 @@ class standard_user_obj :
         )
         self.second_product_price_expect = "$9.99"
         self.second_remove_button_text = "Remove"
-
